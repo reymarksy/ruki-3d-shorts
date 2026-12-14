@@ -1,0 +1,6 @@
+{
+  "name": "ruki-3d-shorts-engine",
+  "private": true,
+  "type": "commonjs",
+  "dependencies": { "three": "0.170.0", "puppeteer-core": "23.11.1" }
+}

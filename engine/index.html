@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+</head>
+<body>
+<script type="module">
+  import { start, E } from '/lib/core.js';
+  import * as C from '/lib/chars.js';
+  import * as WD from '/lib/world.js';
+  import { fx, rollingTire } from '/lib/fx.js';
+  Object.assign(E, { char: (o) => new C.Char(o), M: C.M, FACES: C.FACES, toon: C.toon, addOutline: C.addOutline, world: WD, fx, rollingTire });
+  await start('/film/story.js');
+</script>
+</body></html>

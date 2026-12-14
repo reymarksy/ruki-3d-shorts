@@ -1,0 +1,121 @@
+[
+{
+"at": 0.05,
+"k": "wind",
+"v": 0.35,
+"d": 13.8
+},
+{
+"at": 0.35,
+"k": "hammer",
+"v": 0.6
+},
+{
+"at": 0.73,
+"k": "hammer",
+"v": 0.6
+},
+{
+"at": 1.12,
+"k": "hammer",
+"v": 0.6
+},
+{
+"at": 1.5,
+"k": "hammer",
+"v": 0.6
+},
+{
+"at": 1.88,
+"k": "hammer",
+"v": 0.6
+},
+{
+"word": "nobody",
+"off": -0.45,
+"k": "carby",
+"v": 0.95
+},
+{
+"word": "you",
+"occ": 1,
+"k": "whoosh",
+"v": 0.5
+},
+{
+"word": "racing",
+"k": "carby",
+"v": 0.8
+},
+{
+"word": "barn",
+"off": -0.2,
+"k": "carby",
+"v": 0.7
+},
+{
+"word": "so",
+"k": "whoosh",
+"v": 0.5
+},
+{
+"word": "giant",
+"k": "pop",
+"v": 0.9
+},
+{
+"word": "giant",
+"off": 0.05,
+"k": "boing",
+"v": 0.5
+},
+{
+"word": "sign",
+"k": "hammer",
+"v": 0.6,
+"occ": 1
+},
+{
+"word": "sign",
+"off": 0.31,
+"k": "hammer",
+"v": 0.6,
+"occ": 1
+},
+{
+"word": "the",
+"occ": 0,
+"off": -0.15,
+"k": "whoosh",
+"v": 0.55
+},
+{
+"word": "very",
+"k": "carby",
+"v": 0.7,
+"d": 2.2
+},
+{
+"word": "slow",
+"off": 0.3,
+"k": "pop",
+"v": 0.6
+},
+{
+"word": "takes",
+"k": "crash",
+"v": 1.0
+},
+{
+"word": "with",
+"off": 0.05,
+"k": "rage",
+"v": 0.8
+},
+{
+"word": "with",
+"off": 0.1,
+"k": "rumble",
+"v": 0.7
+}
+]
